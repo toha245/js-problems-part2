@@ -15,18 +15,17 @@ console.log('max value is', max);
 
 
 // homework: min number
-const weights = [5, 3, 6, 7, 8, 12];
 
 function getMin(minWeight){
-    let min = weights[0];
-    for(const weight of weights){
+    let min = minWeight[0];
+    for(const weight of minWeight){
         if(weight < min){
             min = weight;
         }
     }
     return min;
 }
-
+const weights = [5, 3, 6, 7, 8, 12];
 const result = getMin(weights);
 console.log('min value is', result);
 
